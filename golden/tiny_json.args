@@ -1,0 +1,10 @@
+fit
+inputs/tiny.csv
+--at
+1000
+--b
+10
+--b
+50
+--format
+json

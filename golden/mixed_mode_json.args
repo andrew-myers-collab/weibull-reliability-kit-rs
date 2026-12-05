@@ -1,0 +1,6 @@
+fit
+inputs/mixed_mode.csv
+--regress
+y
+--format
+json

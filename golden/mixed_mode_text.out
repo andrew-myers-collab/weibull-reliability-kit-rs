@@ -1,0 +1,27 @@
+method: mrr (rank regression on X)
+beta 0.369
+eta 1977 h
+r^2 0.8906
+mean life (MTTF) 8321 h
+B1 0.007688 h
+B10 4.460 h
+B50 732.6 h
+R(10 h) 0.8677
+h(10 h) 0.005242 per h
+
+method: mle (maximum likelihood)
+beta 0.397
+eta 2132 h
+log-likelihood -173.09
+mean life (MTTF) 7253 h
+B1 0.01960 h
+B10 7.329 h
+B50 846.4 h
+R(10 h) 0.8876
+h(10 h) 0.004728 per h
+
+findings:
+WB011 warning: poor straight-line fit (r^2 0.8906); check for mixed modes or a location parameter
+WB014 info: mrr beta 0.369: early life failures
+WB014 info: mle beta 0.397: early life failures
+data: n=20, failures=20, suspensions=0

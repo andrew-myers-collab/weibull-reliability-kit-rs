@@ -1,0 +1,16 @@
+{
+  "data": null,
+  "findings": [
+    {
+      "id": "WB002",
+      "level": "error",
+      "message": "line 3: time must be > 0"
+    },
+    {
+      "id": "WB001",
+      "level": "error",
+      "message": "line 4: status 'X' is not F or S"
+    }
+  ],
+  "fits": {}
+}

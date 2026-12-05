@@ -1,0 +1,55 @@
+{
+  "data": {
+    "failures": 5,
+    "n": 5,
+    "suspensions": 0,
+    "unit": "h"
+  },
+  "findings": [
+    {
+      "id": "WB010",
+      "level": "warning",
+      "message": "small sample; estimates are uncertain (5 failures)"
+    },
+    {
+      "id": "WB012",
+      "level": "info",
+      "message": "beta from MRR (1.641) and MLE (2.294) differ by more than 20 %"
+    }
+  ],
+  "fits": {
+    "mle": {
+      "b_life": {
+        "10": 127.256,
+        "50": 289.305
+      },
+      "beta": 2.29381,
+      "eta": 339.429,
+      "hazard": {
+        "1000": 0.0273481
+      },
+      "log_likelihood": -31.6969,
+      "mean_life": 300.696,
+      "reliability": {
+        "1000": 6.63866e-06
+      }
+    },
+    "mrr": {
+      "b_life": {
+        "10": 89.1592,
+        "50": 281.031
+      },
+      "beta": 1.64093,
+      "eta": 351.363,
+      "hazard": {
+        "1000": 0.00913006
+      },
+      "mean_life": 314.333,
+      "r2": 0.989778,
+      "regress": "x",
+      "reliability": {
+        "1000": 0.0038336
+      }
+    }
+  }
+}

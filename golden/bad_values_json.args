@@ -1,0 +1,4 @@
+fit
+inputs/bad_values.csv
+--format
+json

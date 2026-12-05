@@ -1,0 +1,6 @@
+fit
+inputs/quoted_crlf.csv
+--at
+400
+--method
+both

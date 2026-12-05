@@ -1,0 +1,4 @@
+fit
+inputs/one_failure.csv
+--format
+json

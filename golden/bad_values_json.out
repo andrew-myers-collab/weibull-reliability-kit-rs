@@ -1,0 +1,41 @@
+{
+  "data": null,
+  "findings": [
+    {
+      "id": "WB001",
+      "level": "error",
+      "message": "line 2: bad time 'abc'"
+    },
+    {
+      "id": "WB001",
+      "level": "error",
+      "message": "line 3: bad time 'inf'"
+    },
+    {
+      "id": "WB001",
+      "level": "error",
+      "message": "line 4: bad count 'x'"
+    },
+    {
+      "id": "WB002",
+      "level": "error",
+      "message": "line 5: count must be >= 1"
+    },
+    {
+      "id": "WB002",
+      "level": "error",
+      "message": "line 6: time must be > 0"
+    },
+    {
+      "id": "WB001",
+      "level": "error",
+      "message": "line 7: status '' is not F or S"
+    },
+    {
+      "id": "WB001",
+      "level": "error",
+      "message": "line 8: bad time \"it's\""
+    }
+  ],
+  "fits": {}
+}

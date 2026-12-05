@@ -1,0 +1,4 @@
+fit
+inputs/missing_col.csv
+--format
+json

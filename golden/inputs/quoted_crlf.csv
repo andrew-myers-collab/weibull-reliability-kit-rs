@@ -1,0 +1,8 @@
+﻿Unit_ID , Time ,STATUS,Count
+"DEMO-Q1, left","300",f,2
+
+DEMO-Q2,300,s,
+DEMO-Q3, 1_000 ,F,
+DEMO-Q4,150,S,1
+DEMO-Q5,700,F
+,,,

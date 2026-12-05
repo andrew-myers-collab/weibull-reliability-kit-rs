@@ -1,0 +1,11 @@
+{
+  "data": null,
+  "findings": [
+    {
+      "id": "WB001",
+      "level": "error",
+      "message": "missing column(s): status"
+    }
+  ],
+  "fits": {}
+}

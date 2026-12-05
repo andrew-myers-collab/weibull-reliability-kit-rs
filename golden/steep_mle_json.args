@@ -1,0 +1,6 @@
+fit
+inputs/steep.csv
+--method
+mle
+--format
+json

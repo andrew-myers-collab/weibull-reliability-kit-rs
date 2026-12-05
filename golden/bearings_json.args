@@ -1,0 +1,14 @@
+fit
+inputs/bearings.csv
+--at
+500
+--at
+2000
+--at
+10000
+--b
+10
+--b
+1
+--format
+json

@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# This input tests a byte-order mark and CRLF line ends; keep its bytes.
+golden/inputs/quoted_crlf.csv binary

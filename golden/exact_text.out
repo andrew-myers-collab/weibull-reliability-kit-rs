@@ -1,0 +1,20 @@
+method: mrr (rank regression on X)
+beta 2.000
+eta 1000 h
+r^2 1.0000
+mean life (MTTF) 886.2 h
+B10 324.6 h
+R(1000 h) 0.3679
+h(1000 h) 0.002000 per h
+
+method: mle (maximum likelihood)
+beta 2.311
+eta 988.2 h
+log-likelihood -73.85
+mean life (MTTF) 875.5 h
+B10 373.2 h
+R(1000 h) 0.3577
+h(1000 h) 0.002376 per h
+
+findings: none
+data: n=10, failures=10, suspensions=0

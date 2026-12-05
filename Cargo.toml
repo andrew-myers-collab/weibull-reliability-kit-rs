@@ -1,0 +1,17 @@
+[package]
+name = "weibull-reliability-kit-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Two-parameter Weibull fit for failure and suspension data (Rust port of weibull-reliability-kit)"
+publish = false
+
+[lib]
+name = "weibull_kit"
+path = "src/lib.rs"
+
+[[bin]]
+name = "weibull"
+path = "src/main.rs"
+
+[dependencies]

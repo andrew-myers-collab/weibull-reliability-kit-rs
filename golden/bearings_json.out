@@ -1,0 +1,58 @@
+{
+  "data": {
+    "failures": 9,
+    "n": 20,
+    "suspensions": 11,
+    "unit": "h"
+  },
+  "findings": [
+    {
+      "id": "WB013",
+      "level": "info",
+      "message": "heavy right censoring (11 of 20 units suspended after the last failure); MLE is usually preferred"
+    }
+  ],
+  "fits": {
+    "mle": {
+      "b_life": {
+        "1": 914.543,
+        "10": 2135.52
+      },
+      "beta": 2.77083,
+      "eta": 4810.85,
+      "hazard": {
+        "10000": 0.00210436,
+        "2000": 0.00012172,
+        "500": 1.04523e-05
+      },
+      "log_likelihood": -85.678,
+      "mean_life": 4282.15,
+      "reliability": {
+        "10000": 0.000503117,
+        "2000": 0.915891,
+        "500": 0.998116
+      }
+    },
+    "mrr": {
+      "b_life": {
+        "1": 816.638,
+        "10": 2026.46
+      },
+      "beta": 2.58545,
+      "eta": 4838.9,
+      "hazard": {
+        "10000": 0.00168892,
+        "2000": 0.000131652,
+        "500": 1.46181e-05
+      },
+      "mean_life": 4297.25,
+      "r2": 0.976019,
+      "regress": "x",
+      "reliability": {
+        "10000": 0.00145552,
+        "2000": 0.903173,
+        "500": 0.997177
+      }
+    }
+  }
+}

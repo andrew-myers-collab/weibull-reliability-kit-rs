@@ -1,0 +1,34 @@
+{
+  "data": {
+    "failures": 10,
+    "n": 10,
+    "suspensions": 0,
+    "unit": "h"
+  },
+  "findings": [],
+  "fits": {
+    "mle": {
+      "b_life": {
+        "10": 373.243
+      },
+      "beta": 2.31137,
+      "eta": 988.151,
+      "hazard": {},
+      "log_likelihood": -73.8536,
+      "mean_life": 875.469,
+      "reliability": {}
+    },
+    "mrr": {
+      "b_life": {
+        "10": 324.593
+      },
+      "beta": 2.0,
+      "eta": 1000.0,
+      "hazard": {},
+      "mean_life": 886.227,
+      "r2": 1.0,
+      "regress": "x",
+      "reliability": {}
+    }
+  }
+}

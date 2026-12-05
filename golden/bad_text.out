@@ -1,0 +1,3 @@
+findings:
+WB002 error: line 3: time must be > 0
+WB001 error: line 4: status 'X' is not F or S

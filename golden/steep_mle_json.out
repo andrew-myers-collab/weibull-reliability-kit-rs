@@ -1,0 +1,21 @@
+{
+  "data": {
+    "failures": 2,
+    "n": 2,
+    "suspensions": 0,
+    "unit": "h"
+  },
+  "findings": [
+    {
+      "id": "WB004",
+      "level": "warning",
+      "message": "MLE has no root in beta [0.01, 100]; MLE skipped"
+    },
+    {
+      "id": "WB010",
+      "level": "warning",
+      "message": "small sample; estimates are uncertain (2 failures)"
+    }
+  ],
+  "fits": {}
+}

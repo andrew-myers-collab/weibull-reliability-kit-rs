@@ -1,0 +1,6 @@
+fit
+inputs/bearings.csv
+--at
+2000
+--b
+10

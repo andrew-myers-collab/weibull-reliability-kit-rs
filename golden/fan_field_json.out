@@ -1,0 +1,57 @@
+{
+  "data": {
+    "failures": 17,
+    "n": 30,
+    "suspensions": 13,
+    "unit": "h"
+  },
+  "findings": [
+    {
+      "id": "WB014",
+      "level": "info",
+      "message": "mrr beta 0.733: early life failures"
+    },
+    {
+      "id": "WB014",
+      "level": "info",
+      "message": "mle beta 0.776: early life failures"
+    }
+  ],
+  "fits": {
+    "mle": {
+      "b_life": {
+        "10": 1225.72
+      },
+      "beta": 0.775751,
+      "eta": 22296.3,
+      "hazard": {
+        "1000": 6.97959e-05,
+        "100000": 2.48503e-05
+      },
+      "log_likelihood": -185.016,
+      "mean_life": 25844.2,
+      "reliability": {
+        "1000": 0.913957,
+        "100000": 0.0406244
+      }
+    },
+    "mrr": {
+      "b_life": {
+        "10": 1034.22
+      },
+      "beta": 0.732769,
+      "eta": 22302.5,
+      "hazard": {
+        "1000": 7.53244e-05,
+        "100000": 2.20025e-05
+      },
+      "mean_life": 27080.8,
+      "r2": 0.989129,
+      "regress": "x",
+      "reliability": {
+        "1000": 0.902313,
+        "100000": 0.0496549
+      }
+    }
+  }
+}

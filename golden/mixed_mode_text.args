@@ -1,0 +1,10 @@
+fit
+inputs/mixed_mode.csv
+--at
+10
+--b
+1
+--b
+10
+--b
+50

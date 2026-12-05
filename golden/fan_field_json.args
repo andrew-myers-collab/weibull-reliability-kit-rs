@@ -1,0 +1,8 @@
+fit
+inputs/fan_field.csv
+--at
+1000
+--at
+100000
+--format
+json

@@ -1,0 +1,16 @@
+fit
+inputs/tiny.csv
+--method
+mrr
+--regress
+y
+--at
+250
+--at
+250
+--b
+2.5
+--b
+2.5
+--unit
+cycles

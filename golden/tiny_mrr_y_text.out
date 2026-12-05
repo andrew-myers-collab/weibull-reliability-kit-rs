@@ -1,0 +1,14 @@
+method: mrr (rank regression on Y)
+beta 1.624
+eta 352.5 cycles
+r^2 0.9898
+mean life (MTTF) 315.6 cycles
+B2.5 36.65 cycles
+R(250 cycles) 0.5641
+h(250 cycles) 0.003719 per cycles
+R(250 cycles) 0.5641
+h(250 cycles) 0.003719 per cycles
+
+findings:
+WB010 warning: small sample; estimates are uncertain (5 failures)
+data: n=5, failures=5, suspensions=0

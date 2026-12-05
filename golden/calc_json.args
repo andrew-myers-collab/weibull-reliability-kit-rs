@@ -1,0 +1,13 @@
+calc
+--beta
+0.8
+--eta
+20000
+--at
+1000
+--at
+1e6
+--b
+10
+--format
+json

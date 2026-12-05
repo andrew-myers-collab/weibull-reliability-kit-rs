@@ -1,0 +1,50 @@
+{
+  "data": {
+    "failures": 20,
+    "n": 20,
+    "suspensions": 0,
+    "unit": "h"
+  },
+  "findings": [
+    {
+      "id": "WB011",
+      "level": "warning",
+      "message": "poor straight-line fit (r^2 0.8906); check for mixed modes or a location parameter"
+    },
+    {
+      "id": "WB014",
+      "level": "info",
+      "message": "mrr beta 0.329: early life failures"
+    },
+    {
+      "id": "WB014",
+      "level": "info",
+      "message": "mle beta 0.397: early life failures"
+    }
+  ],
+  "fits": {
+    "mle": {
+      "b_life": {
+        "10": 7.32863
+      },
+      "beta": 0.396666,
+      "eta": 2132.39,
+      "hazard": {},
+      "log_likelihood": -173.087,
+      "mean_life": 7253.41,
+      "reliability": {}
+    },
+    "mrr": {
+      "b_life": {
+        "10": 2.52817
+      },
+      "beta": 0.328867,
+      "eta": 2369.14,
+      "hazard": {},
+      "mean_life": 14964.8,
+      "r2": 0.890578,
+      "regress": "y",
+      "reliability": {}
+    }
+  }
+}

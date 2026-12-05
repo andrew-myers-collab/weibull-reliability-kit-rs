@@ -1,0 +1,12 @@
+method: mrr (rank regression on X)
+beta 1274.065
+eta 1001 h
+r^2 1.0000
+mean life (MTTF) 1000 h
+B10 999.1 h
+
+findings:
+WB004 warning: MLE has no root in beta [0.01, 100]; MLE skipped
+WB010 warning: small sample; estimates are uncertain (2 failures)
+WB014 info: mrr beta 1274.065: rapid wear-out
+data: n=2, failures=2, suspensions=0

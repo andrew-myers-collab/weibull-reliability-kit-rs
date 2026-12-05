@@ -1,0 +1,21 @@
+method: mrr (rank regression on X)
+beta 2.585
+eta 4839 h
+r^2 0.9760
+mean life (MTTF) 4297 h
+B10 2026 h
+R(2000 h) 0.9032
+h(2000 h) 0.0001317 per h
+
+method: mle (maximum likelihood)
+beta 2.771
+eta 4811 h
+log-likelihood -85.68
+mean life (MTTF) 4282 h
+B10 2136 h
+R(2000 h) 0.9159
+h(2000 h) 0.0001217 per h
+
+findings:
+WB013 info: heavy right censoring (11 of 20 units suspended after the last failure); MLE is usually preferred
+data: n=20, failures=9, suspensions=11

@@ -1,0 +1,4 @@
+fit
+inputs/exact.csv
+--format
+json

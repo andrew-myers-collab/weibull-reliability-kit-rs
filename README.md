@@ -1,5 +1,7 @@
 # weibull-reliability-kit-rs
 
+[![ci](https://github.com/andrew-myers-collab/weibull-reliability-kit-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/weibull-reliability-kit-rs/actions/workflows/ci.yml)
+
 Rust port of the Python tool `weibull-reliability-kit`: a two-parameter Weibull fit for failure and suspension data, with the same rules, rounding, and exit codes.
 
 ## Problem
